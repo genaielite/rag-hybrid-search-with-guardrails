@@ -1,0 +1,1 @@
+Installation requires Python 3.10+. Use `pip install nimbus-toolkit`. For Docker, pull `nimbus/toolkit:latest`. To verify, run `nimbus --version`. For production, enable HTTPS and a managed Postgres.

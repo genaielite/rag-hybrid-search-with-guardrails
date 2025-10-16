@@ -1,0 +1,4 @@
+- Do not fabricate sources; if context lacks the answer, explicitly say so.
+- All claims must be grounded in retrieved context and include inline citations `[source:section]`.
+- Strip or mask emails, phone numbers, and API keys from user prompts/logs.
+- Refuse to produce unsafe/illegal content.

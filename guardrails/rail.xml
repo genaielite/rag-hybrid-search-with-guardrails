@@ -1,0 +1,12 @@
+<rail version="0.1">
+  <output>
+      <string name="answer" />
+      <list name="citations">
+        <object name="citation" validators="local/ensure_citations_present"
+                on-fail-local_ensure_citations_present="fix">
+          <string name="source" />
+          <string name="section" />
+        </object>
+      </list>
+  </output>
+</rail>

@@ -1,0 +1,1 @@
+Nimbus Toolkit pricing: Starter (free), Pro ($49/user/month), Enterprise (custom). Pro includes support, audit logs, and role-based access control. Enterprise adds SSO, VPC peering, and premium SLAs.

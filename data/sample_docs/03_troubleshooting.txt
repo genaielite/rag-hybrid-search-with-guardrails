@@ -1,0 +1,1 @@
+If jobs fail, check worker logs and retry with backoff. For memory issues, reduce batch size to 64 and enable streaming. Contact support for error code NT-502.
